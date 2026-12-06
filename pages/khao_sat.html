@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Khảo Sát Năng Lực - Lớp 12A3</title>
+    <!-- Liên kết tệp định dạng CSS ngoài -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Header: Tiêu đề trang web -->
+    <header class="header">
+        <h1>HỆ THỐNG TRA CỨU BÀI GIẢNG & ĐỊNH HƯỚNG NGHỀ NGHIỆP LỚP 12</h1>
+        <p>Hỗ trợ tra cứu kiến thức trọng tâm, đánh giá thế mạnh và gợi ý khối thi THPT Quốc gia</p>
+    </header>
+
+    <!-- Navigation Bar: Thanh điều hướng trang web -->
+    <nav class="navbar">
+        <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
+        <ul id="navMenu" class="nav-menu">
+            <li><a href="../index.html">Trang Chủ (Giới Thiệu)</a></li>
+            <li><a href="khao_sat.html">Bài Khảo Sát Năng Lực</a></li>
+            <li><a href="tai_lieu.html">Tra Cứu Bài Giảng</a></li>
+            <li><a href="lien_he.html">Liên Hệ hoặc Góp Ý</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container: Khung chứa nội dung chính -->
+    <main class="container">
+
+        <!-- Biểu mẫu trắc nghiệm tính điểm thế mạnh -->
+        <section id="danhgia" class="card">
+            <h2>Bài Khảo Sát Đánh Giá Thế Mạnh Năng Lực</h2>
+            <p>Hãy hoàn thành 3 câu hỏi trắc nghiệm dưới đây để hệ thống tự động tính điểm và gợi ý khối thi:</p>
+            <p><em>(Bài khảo sát sử dụng cho mục đích tham khảo, vui lòng không xem là tiêu chuẩn để lựa chọn ngành
+                    nghề)</em></p>
+
+            <form id="quizForm" onsubmit="return tinhDiemAndGoiY(event)">
+
+                <!-- Câu 1 -->
+                <fieldset class="question-group">
+                    <legend><strong>Câu 1:</strong> Bạn cảm thấy hứng thú nhất khi giải quyết dạng bài tập nào?</legend>
+                    <label><input type="radio" name="q1" value="TUNHIEN" required> Bài toán logic, công thức tính toán
+                        tự nhiên</label><br>
+                    <label><input type="radio" name="q1" value="XAHHOI"> Viết bài cảm nhận, phân tích sự kiện lịch sử,
+                        ngôn ngữ</label><br>
+                    <label><input type="radio" name="q1" value="CONGNGHE"> Lập trình máy tính, thiết kế sản phẩm công
+                        nghệ, tự động hóa</label>
+                </fieldset>
+
+                <!-- Câu 2 -->
+                <fieldset class="question-group">
+                    <legend><strong>Câu 2:</strong> Nhóm môn học nào bạn thường đạt kết quả cao nhất trên lớp?</legend>
+                    <label><input type="radio" name="q2" value="TUNHIEN" required> Các môn Khoa học Tự nhiên</label><br>
+                    <label><input type="radio" name="q2" value="XAHHOI"> Các môn Khoa học Xã hội & Ngoại ngữ</label><br>
+                    <label><input type="radio" name="q2" value="CONGNGHE"> Môn Tin học, Công nghệ hoặc Kỹ thuật
+                        số</label>
+                </fieldset>
+
+                <!-- Câu 3 -->
+                <fieldset class="question-group">
+                    <legend><strong>Câu 3:</strong> Định hướng môi trường làm việc mong muốn của bạn trong tương lai?
+                    </legend>
+                    <label><input type="radio" name="q3" value="TUNHIEN" required> Phòng nghiên cứu, viện y tế, tài
+                        chính - ngân hàng, phân tích dữ liệu</label><br>
+                    <label><input type="radio" name="q3" value="XAHHOI"> Báo chí truyền thông, giáo dục, luật sư, ngoại
+                        giao, biên phiên dịch</label><br>
+                    <label><input type="radio" name="q3" value="CONGNGHE"> Công ty công nghệ phần mềm, trí tuệ nhân tạo
+                        (AI), thiết kế đồ họa</label>
+                </fieldset>
+
+                <button type="submit" class="btn-submit">Nộp Bài & Tính Điểm Định Hướng</button>
+            </form>
+        </section>
+
+        <!-- Vùng hiển thị kết quả phân tích -->
+        <section id="ketqua" class="card">
+            <h2>Kết Quả Phân Tích & Gợi Ý Khối Thi / Ngành Nghề</h2>
+            <div id="resultContent" class="result-box">
+                <p><em>Vui lòng hoàn thành bài test ở trên và nhấn "Nộp Bài" để xem kết quả đánh giá tại đây.</em></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer: Chân trang -->
+    <footer class="footer">
+        <p>&copy; 2026 Dự án Thiết kế Web Của Lớp 12A3 | Môn Tin Học 12</p>
+    </footer>
+
+    <!-- Liên kết tệp kịch bản JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

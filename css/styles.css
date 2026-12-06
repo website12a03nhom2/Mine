@@ -1,0 +1,257 @@
+/* 1. ĐỊNH DẠNG CHUNG */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+button,
+input,
+textarea {
+    font-family: Times New Roman, serif;
+}
+
+body {
+    line-height: 2;
+    background-color: WhiteSmoke;
+    color: Black;
+}
+
+/* 2. HEADER VÀ MENU 3 GẠCH */
+.header {
+    background-color: SteelBlue;
+    color: White;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.navbar {
+    background-color: #6b9bc3;
+    text-align: center;
+}
+
+.menu-btn {
+    width: 100%;
+    border: none;
+    background-color: #6b9bc3;
+    color: White;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+.nav-menu {
+    list-style: none;
+    display: none;
+    /* Ẩn menu mặc định */
+}
+
+.nav-menu.show {
+    display: block;
+    /* Hiện menu khi bấm nút 3 gạch */
+}
+
+.nav-menu a {
+    display: block;
+    color: White;
+    padding: 12px 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu-btn:hover,
+.nav-menu a:hover {
+    background-color: Black;
+}
+
+/* 3. KHUNG NỘI DUNG CHÍNH */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.card {
+    background-color: White;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 1px solid Gray;
+    overflow-x: auto;
+}
+
+.card h2 {
+    color: SteelBlue;
+    margin-bottom: 15px;
+    border-bottom: 2px solid SteelBlue;
+    padding-bottom: 5px;
+}
+
+/* 4. BẢNG BÀI GIẢNG VÀ VIDEO */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid Silver;
+    padding: 10px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: LightSlateGray;
+    color: White;
+}
+
+.video-link {
+    display: inline-block;
+    text-align: center;
+    color: Black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.video-link img {
+    width: 240px;
+    max-width: 100%;
+    height: 135px;
+    border-radius: 4px;
+    border: 1px solid Silver;
+}
+
+/* 5. BIỂU MẪU KHẢO SÁT VÀ GÓP Ý */
+.question-group {
+    border: 1px solid Silver;
+    background-color: #f6f6f6;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.question-group legend {
+    padding: 0 8px;
+    color: SteelBlue;
+}
+
+.feedback-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: SteelBlue;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid Silver;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: LimeGreen;
+    color: White;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: Black;
+}
+
+/* 6. KHUNG THÔNG TIN, KẾT QUẢ VÀ FOOTER */
+.contact-info {
+    background-color: #f6f6f6;
+    border-left: 4px solid SteelBlue;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.contact-info a {
+    color: SteelBlue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.video-link:hover,
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.result-box {
+    background-color: #ddd;
+    padding: 15px;
+    border-left: 5px solid;
+    border-radius: 4px;
+}
+
+.footer {
+    background-color: SteelBlue;
+    color: White;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* 7. TƯƠNG THÍCH THIẾT BỊ DI ĐỘNG (RESPONSIVE) */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .data-table {
+        table-layout: fixed;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 6px;
+        font-size: 13px;
+        overflow-wrap: break-word;
+    }
+
+    .data-table th:nth-child(1) {
+        width: 23%;
+    }
+
+    .data-table th:nth-child(2) {
+        width: 37%;
+    }
+
+    .data-table th:nth-child(3) {
+        width: 40%;
+    }
+
+    .video-link {
+        display: block;
+        width: 100%;
+    }
+
+    .video-link img {
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+    }
+}

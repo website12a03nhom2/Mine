@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ & Góp Ý - Lớp 12A3</title>
+    <!-- Liên kết tệp định dạng CSS ngoài -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Header: Tiêu đề trang web -->
+    <header class="header">
+        <h1>HỆ THỐNG TRA CỨU BÀI GIẢNG & ĐỊNH HƯỚNG NGHỀ NGHIỆP LỚP 12</h1>
+        <p>Hỗ trợ tra cứu kiến thức trọng tâm, đánh giá thế mạnh và gợi ý khối thi THPT Quốc gia</p>
+    </header>
+
+    <!-- Navigation Bar: Thanh điều hướng trang web -->
+    <nav class="navbar">
+        <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
+        <ul id="navMenu" class="nav-menu">
+            <li><a href="../index.html">Trang Chủ (Giới Thiệu)</a></li>
+            <li><a href="khao_sat.html">Bài Khảo Sát Năng Lực</a></li>
+            <li><a href="tai_lieu.html">Tra Cứu Bài Giảng</a></li>
+            <li><a href="lien_he.html">Liên Hệ hoặc Góp Ý</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container: Khung chứa nội dung chính -->
+    <main class="container">
+
+        <!-- PHẦN 4: Liên hệ hoặc góp ý -->
+        <section id="gopy" class="card">
+            <h2>Liên Hệ & Góp Ý</h2>
+            <p>Nếu bạn có thắc mắc hoặc muốn đóng góp ý kiến để cải thiện trang web, vui lòng liên hệ với nhóm đã thực
+                hiện dự án này ở Lớp 12A3 hoặc điền biểu mẫu dưới đây:</p>
+
+            <div class="contact-info">
+                <p><strong>Đơn vị thực hiện:</strong> Nhóm Lớp 12A3 - Môn Tin Học 12</p>
+                <p><strong>Email liên hệ:</strong> <a href="mailto:skystar120404@gmail.com">skystar120404@gmail.com</a>
+                </p>
+            </div>
+
+            <form action="#gopy" class="feedback-form">
+                <label for="hoTen"><strong>Họ và tên:</strong></label>
+                <input type="text" id="hoTen" name="hoTen" placeholder="Nhập họ và tên của bạn..." required>
+
+                <label for="email"><strong>Email:</strong></label>
+                <input type="email" id="email" name="email" placeholder="Nhập địa chỉ email..." required>
+
+                <label for="noiDung"><strong>Nội dung góp ý:</strong></label>
+                <textarea id="noiDung" name="noiDung" rows="4"
+                    placeholder="Nhập ý kiến đóng góp hoặc câu hỏi của bạn tại đây..." required></textarea>
+
+                <button type="submit" class="btn-submit">Gửi Góp Ý</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer: Chân trang -->
+    <footer class="footer">
+        <p>&copy; 2026 Dự án Thiết kế Web Của Lớp 12A3 | Môn Tin Học 12</p>
+    </footer>
+
+    <!-- Liên kết tệp kịch bản JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
